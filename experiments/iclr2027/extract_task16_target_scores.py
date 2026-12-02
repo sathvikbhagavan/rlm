@@ -19,6 +19,19 @@ def sha256_file(path: Path) -> str:
     return digest.hexdigest()
 
 
+def full_prefix_metrics(parsed: int, false_positives: int, references: int) -> dict[str, float]:
+    """Reconstruct exact set metrics from deduplicated prefix counts in the archive."""
+    hits = parsed - false_positives
+    if not (0 <= hits <= min(parsed, references)) or references < 1:
+        raise ValueError(f"Inconsistent prefix counts: {parsed=}, {false_positives=}, {references=}")
+    return {
+        "f1": 2 * hits / (parsed + references),
+        "precision": hits / parsed if parsed else 0.0,
+        "recall": hits / references,
+        "exact_match": float(hits == parsed == references),
+    }
+
+
 def compact_row(run_id: str, payload: dict[str, Any], question: dict[str, Any]) -> dict[str, Any]:
     score = question["scores"]
     return {
@@ -28,10 +41,11 @@ def compact_row(run_id: str, payload: dict[str, Any], question: dict[str, Any]) 
         "repetition": int(run_id.rsplit("-r", 1)[1]),
         "target": question["question_id"],
         "canonical_question_id": question["canonical_question_id"],
-        "f1": float(score["f1"]),
-        "precision": float(score["precision"]),
-        "recall": float(score["recall"]),
-        "exact_match": float(score["is_exact_match"]),
+        **full_prefix_metrics(
+            int(score["parsed_chain_count"]),
+            len(question["false_positive_chains"]),
+            int(score["ground_truth_chain_count"]),
+        ),
         "ground_truth_chain_count": int(score["ground_truth_chain_count"]),
         "parsed_chain_count": int(score["parsed_chain_count"]),
         "valid_chain_count": int(score["valid_chain_count"]),

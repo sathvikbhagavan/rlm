@@ -7,7 +7,7 @@ anthropic/claude-haiku-4.5,Claude,name_only,2,lactam_dipeptide,rxh-t4-task16-lac
 anthropic/claude-haiku-4.5,Claude,name_only,2,pyrimidine_piperazine,rxh-t4-task16-pyrimidine-piperazine,0.0,0.0,0.0,0.0,31,0,0,0,prospective-claude-haiku-4.5-task16-name_only-rlm-xfull-r02
 anthropic/claude-haiku-4.5,Claude,name_only,3,benzamide_pyrazole,rxh-t4-task16-benzamide-pyrazole,0.0,0.0,0.0,0.0,12,888,0,888,prospective-claude-haiku-4.5-task16-name_only-rlm-xfull-r03
 anthropic/claude-haiku-4.5,Claude,name_only,3,lactam_dipeptide,rxh-t4-task16-lactam-dipeptide,0.0,0.0,0.0,0.0,10,50000,0,50000,prospective-claude-haiku-4.5-task16-name_only-rlm-xfull-r03
-anthropic/claude-haiku-4.5,Claude,name_only,3,pyrimidine_piperazine,rxh-t4-task16-pyrimidine-piperazine,0.7843137254901961,1.0,0.6451612903225806,0.0,31,237701,20,237681,prospective-claude-haiku-4.5-task16-name_only-rlm-xfull-r03
+anthropic/claude-haiku-4.5,Claude,name_only,3,pyrimidine_piperazine,rxh-t4-task16-pyrimidine-piperazine,0.00016825669240994062,8.413931788254993e-05,0.6451612903225806,0.0,31,237701,20,237681,prospective-claude-haiku-4.5-task16-name_only-rlm-xfull-r03
 anthropic/claude-haiku-4.5,Claude,name_only,4,benzamide_pyrazole,rxh-t4-task16-benzamide-pyrazole,0.0,0.0,0.0,0.0,12,2,0,2,prospective-claude-haiku-4.5-task16-name_only-rlm-xfull-r04
 anthropic/claude-haiku-4.5,Claude,name_only,4,lactam_dipeptide,rxh-t4-task16-lactam-dipeptide,0.0,0.0,0.0,0.0,10,2,0,2,prospective-claude-haiku-4.5-task16-name_only-rlm-xfull-r04
 anthropic/claude-haiku-4.5,Claude,name_only,4,pyrimidine_piperazine,rxh-t4-task16-pyrimidine-piperazine,0.0,0.0,0.0,0.0,31,0,0,0,prospective-claude-haiku-4.5-task16-name_only-rlm-xfull-r04
@@ -78,7 +78,7 @@ RCP-AIaaS/Qwen/Qwen3.5-397B-A17B,Qwen,structure_plus_class,1,benzamide_pyrazole,
 RCP-AIaaS/Qwen/Qwen3.5-397B-A17B,Qwen,structure_plus_class,1,lactam_dipeptide,rxh-t4-task16-lactam-dipeptide,0.0,0.0,0.0,0.0,10,6,0,6,prospective-qwen3.5-397b-task16-structure_plus_class-rlm-xfull-r01
 RCP-AIaaS/Qwen/Qwen3.5-397B-A17B,Qwen,structure_plus_class,1,pyrimidine_piperazine,rxh-t4-task16-pyrimidine-piperazine,0.0,0.0,0.0,0.0,31,3,0,3,prospective-qwen3.5-397b-task16-structure_plus_class-rlm-xfull-r01
 RCP-AIaaS/Qwen/Qwen3.5-397B-A17B,Qwen,structure_plus_class,2,benzamide_pyrazole,rxh-t4-task16-benzamide-pyrazole,1.0,1.0,1.0,1.0,12,12,12,0,prospective-qwen3.5-397b-task16-structure_plus_class-rlm-xfull-r02
-RCP-AIaaS/Qwen/Qwen3.5-397B-A17B,Qwen,structure_plus_class,2,lactam_dipeptide,rxh-t4-task16-lactam-dipeptide,1.0,1.0,1.0,1.0,10,1478327,10,1478317,prospective-qwen3.5-397b-task16-structure_plus_class-rlm-xfull-r02
+RCP-AIaaS/Qwen/Qwen3.5-397B-A17B,Qwen,structure_plus_class,2,lactam_dipeptide,rxh-t4-task16-lactam-dipeptide,1.3528715035881534e-05,6.764403274782913e-06,1.0,0.0,10,1478327,10,1478317,prospective-qwen3.5-397b-task16-structure_plus_class-rlm-xfull-r02
 RCP-AIaaS/Qwen/Qwen3.5-397B-A17B,Qwen,structure_plus_class,2,pyrimidine_piperazine,rxh-t4-task16-pyrimidine-piperazine,0.0,0.0,0.0,0.0,31,2,0,2,prospective-qwen3.5-397b-task16-structure_plus_class-rlm-xfull-r02
 RCP-AIaaS/Qwen/Qwen3.5-397B-A17B,Qwen,structure_plus_class,3,benzamide_pyrazole,rxh-t4-task16-benzamide-pyrazole,1.0,1.0,1.0,1.0,12,12,12,0,prospective-qwen3.5-397b-task16-structure_plus_class-rlm-xfull-r03
 RCP-AIaaS/Qwen/Qwen3.5-397B-A17B,Qwen,structure_plus_class,3,lactam_dipeptide,rxh-t4-task16-lactam-dipeptide,0.0,0.0,0.0,0.0,10,0,0,0,prospective-qwen3.5-397b-task16-structure_plus_class-rlm-xfull-r03
@@ -87,5 +87,5 @@ RCP-AIaaS/Qwen/Qwen3.5-397B-A17B,Qwen,structure_plus_class,4,benzamide_pyrazole,
 RCP-AIaaS/Qwen/Qwen3.5-397B-A17B,Qwen,structure_plus_class,4,lactam_dipeptide,rxh-t4-task16-lactam-dipeptide,0.0,0.0,0.0,0.0,10,2,0,2,prospective-qwen3.5-397b-task16-structure_plus_class-rlm-xfull-r04
 RCP-AIaaS/Qwen/Qwen3.5-397B-A17B,Qwen,structure_plus_class,4,pyrimidine_piperazine,rxh-t4-task16-pyrimidine-piperazine,0.0,0.0,0.0,0.0,31,3,0,3,prospective-qwen3.5-397b-task16-structure_plus_class-rlm-xfull-r04
 RCP-AIaaS/Qwen/Qwen3.5-397B-A17B,Qwen,structure_plus_class,5,benzamide_pyrazole,rxh-t4-task16-benzamide-pyrazole,0.0,0.0,0.0,0.0,12,0,0,0,prospective-qwen3.5-397b-task16-structure_plus_class-rlm-xfull-r05
-RCP-AIaaS/Qwen/Qwen3.5-397B-A17B,Qwen,structure_plus_class,5,lactam_dipeptide,rxh-t4-task16-lactam-dipeptide,1.0,1.0,1.0,1.0,10,1478327,10,1478317,prospective-qwen3.5-397b-task16-structure_plus_class-rlm-xfull-r05
+RCP-AIaaS/Qwen/Qwen3.5-397B-A17B,Qwen,structure_plus_class,5,lactam_dipeptide,rxh-t4-task16-lactam-dipeptide,1.3528715035881534e-05,6.764403274782913e-06,1.0,0.0,10,1478327,10,1478317,prospective-qwen3.5-397b-task16-structure_plus_class-rlm-xfull-r05
 RCP-AIaaS/Qwen/Qwen3.5-397B-A17B,Qwen,structure_plus_class,5,pyrimidine_piperazine,rxh-t4-task16-pyrimidine-piperazine,0.0,0.0,0.0,0.0,31,0,0,0,prospective-qwen3.5-397b-task16-structure_plus_class-rlm-xfull-r05
