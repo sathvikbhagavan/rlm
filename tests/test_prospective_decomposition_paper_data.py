@@ -73,13 +73,14 @@ def test_compact_target_score_preserves_scientific_fields() -> None:
                 "parsed_chain_count": 6,
                 "valid_chain_count": 5,
             },
-            "false_positive_chains": [[1, 2], [3, 4]],
+            "false_positive_chains": [[1, 2], [3, 4], [4, 5], [5, 6]],
         },
     )
 
     assert row["repetition"] == 3
     assert row["target"] == "lactam_dipeptide"
     assert row["condition"] == "structure_plus_class"
-    assert row["f1"] == 0.5
+    assert row["f1"] == 4 / 9
+    assert row["precision"] == 2 / 6
     assert row["exact_match"] == 0.0
-    assert row["false_positive_chain_count"] == 2
+    assert row["false_positive_chain_count"] == 4

@@ -7,7 +7,6 @@ from collections import defaultdict
 from dataclasses import dataclass
 
 from rdkit import Chem, RDLogger
-
 from task11_synthetic_chain_graph import canonicalize_components
 
 RDLogger.DisableLog("rdApp.*")
@@ -521,9 +520,14 @@ def score_chain_predictions(
         filters = context_filters_from_records(records)
 
     gt_set = set(gt.accepted_reaction_indices or (gt.reaction_indices,))
-    valid_pred: list[tuple[int, ...]] = []
+    # Route checks explain predictions. Every distinct parsed tuple enters precision.
+    predictions: set[tuple[int, ...]] = set()
+    valid_count = 0
     invalid_reasons: list[str] = []
     for chain in pred_chains:
+        if chain in predictions:
+            continue
+        predictions.add(chain)
         ok, reason = verify_predicted_prefix(
             chain,
             gt.target_smiles,
@@ -533,23 +537,22 @@ def score_chain_predictions(
             filters=filters,
         )
         if ok:
-            valid_pred.append(chain)
-        else:
+            valid_count += 1
+        elif len(invalid_reasons) < 3:
             invalid_reasons.append(f"{chain}: {reason}")
 
-    valid_set = set(valid_pred)
-    precision, recall, f1 = precision_recall_f1(valid_set, gt_set)
-    is_exact_match = valid_set == gt_set
+    precision, recall, f1 = precision_recall_f1(predictions, gt_set)
+    is_exact_match = predictions == gt_set
     return {
         "precision": precision,
         "recall": recall,
         "f1": f1,
         "is_exact_match": float(is_exact_match),
-        "parsed_chain_count": len(pred_chains),
-        "valid_chain_count": len(valid_set),
+        "parsed_chain_count": len(predictions),
+        "valid_chain_count": valid_count,
         "ground_truth_chain_count": len(gt_set),
-        "invalid_chain_count": len(pred_chains) - len(valid_set),
-        "validity_reason": "; ".join(invalid_reasons[:3]) if invalid_reasons else "ok",
+        "invalid_chain_count": len(predictions) - valid_count,
+        "validity_reason": "; ".join(invalid_reasons) if invalid_reasons else "ok",
     }
 
 

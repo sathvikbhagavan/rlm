@@ -1,15 +1,16 @@
 {
-  "aggregates_sha256": "23d900211dcefe7938ca6e20f6c0a402cb107c110ee5ecf308172432f361fd7c",
+  "aggregates_sha256": "50339b49be3cf8e11ca8fc7bec8186f609d5bb4882eb2e54abc8b7a4d372f73f",
   "campaign": "iclr2027-task16-prospective-decomposition-v1",
-  "generated_at": "2026-09-26T00:59:48.034632+00:00",
-  "git_commit": "a74cae3a776406b053792ea47b488180ce812b65",
+  "generated_at": "2026-12-02T22:15:32.934700+00:00",
+  "git_commit": "85ea5c1193e0add0fe3e16a7e6142b10e31260a5",
   "jobs": 30,
-  "records_sha256": "7190b810c8f073e1d1eb0085c1207fee48eb3d8d63a71334fd1da37fb5e1b6a3",
+  "metric_definition": "Full distinct parsed tuples against the recorded reference set.",
+  "records_sha256": "b4e46b885f4e9c457644628f858fc3e74fd241995afcc5adfa5bd6543f82b0ee",
   "selection": "Qwen and Claude; three conditions; five repetitions; three targets",
   "snapshot_files": {
-    "/home/amin/rlm_dashboard/artifacts/control-room/shared/liacpc14-prospective-v1-e1cb6c67.json": "5cce021c8583dc298656e7bdb8f1d77d411807a1bedb064f1799cbf7835e213c"
+    "liacpc14-prospective-v1-e1cb6c67.json": "bc4413435278dc8fede002f01cebee6d725905b5ea031d4f7c2d02d5f4b8a90f"
   },
-  "target_records_sha256": "33b5ccbaaf88932267edebe7b15ade9d5604cbf387423001ead2520137e2e0df",
+  "target_records_sha256": "4a753786205347aae42bbac9512ba32ba33946fc7cddfa85d146f5e070b145e1",
   "target_score_pack": {
     "path": "paper_plots/gold/source_packs/task16-target-scores.json",
     "sha256": "04ad8142b60991784058937b64a717935988f6c4afcb9af15fbc4c5956300945"

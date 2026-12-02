@@ -190,3 +190,49 @@ def test_selected_ground_truth_is_condition_independent() -> None:
             hardcoded_prefixes_for_question(question_id) == expected
             for _condition in generate_prospective_decomposition.PROMPT_CONDITIONS
         )
+
+
+def test_score_keeps_rejected_prefixes_and_deduplicates() -> None:
+    from task16_truncated_synthesis_graph import (
+        ContextFilters,
+        GroundTruthPrefixes,
+        parse_chains,
+        score_chain_predictions,
+    )
+
+    key = (1, 2, 3, 4)
+    extra = (101, 102, 103, 104)
+    gt = GroundTruthPrefixes("example", "CC", key)
+    context = ContextFilters(0, 3, frozenset())
+    chains = parse_chains("1,2,3,4\n101,102,103,104\n1,2,3,4")
+    assert chains == [key, extra]
+    molecules = ("CC", "CCC", "CCCC", "CCCCC", "CCCCCC")
+    records = {
+        i: ReactionRecord(i, "", (molecules[i - 1],), (molecules[i],))
+        for i in key
+    }
+    full_chains = (key + (5,),)
+    def score(predictions):
+        return score_chain_predictions(predictions, gt, records, full_chains=full_chains, filters=context)
+
+    scores = score(chains + [extra])
+    assert scores["parsed_chain_count"] == 2
+    assert scores["valid_chain_count"] == scores["invalid_chain_count"] == 1
+    assert scores["precision"] == 0.5
+    assert scores["recall"] == 1.0
+    assert scores["f1"] == 2 / 3
+    assert scores["is_exact_match"] == 0.0
+    assert score([key, key])["is_exact_match"] == 1
+    assert score([extra])["f1"] == score([])["f1"] == 0
+
+
+def test_functional_group_chain_score_keeps_rejected_predictions() -> None:
+    from task13_fg_chain_graph import GroundTruthPath, score_chain_predictions
+
+    chain = tuple(range(7))
+    extra = tuple(reversed(chain))
+    gt = GroundTruthPath("ester", "amide", "test", chain, (), ())
+    score = score_chain_predictions([chain, extra, extra], gt, {})
+    assert score["parsed_chain_count"] == 2
+    assert (score["precision"], score["recall"], score["f1"]) == (0.5, 1.0, 2 / 3)
+    assert score["is_exact_match"] == 0.0

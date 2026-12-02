@@ -64,3 +64,7 @@ uv run --frozen python paper_plots/scripts/build_prospective_decomposition.py
 uv run --with-requirements paper_plots/requirements.txt \
   python paper_plots/scripts/plot_prospective_appendix.py
 ```
+
+## Full-answer chain-score correction
+
+The [chain audit](chain_score_correction/README.md) supersedes the historical F1 values for functional-group chains, truncated routes, and aggregates containing those tasks. It includes the per-run evidence and the figure rebuild commands.

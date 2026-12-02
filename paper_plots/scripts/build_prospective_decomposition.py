@@ -13,6 +13,7 @@ from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
+from experiments.iclr2027.extract_task16_target_scores import full_prefix_metrics
 from rxnhaystack.control_room import (
     PROSPECTIVE_CAMPAIGN,
     load_snapshot_directory,
@@ -162,6 +163,30 @@ def build_rows(campaign: dict[str, Any]) -> list[dict[str, Any]]:
     return sorted(rows, key=lambda item: item["run_id"])
 
 
+def rescore_targets(rows: list[dict[str, Any]], targets: list[dict[str, Any]]) -> None:
+    """Use each of the three target predictions once, including with historical score packs."""
+    by_run = {row["run_id"]: {} for row in rows}
+    for target in targets:
+        scores = full_prefix_metrics(
+            int(target["parsed_chain_count"]),
+            int(target["false_positive_chain_count"]),
+            int(target["ground_truth_chain_count"]),
+        )
+        target.update(scores)
+        answers = by_run[target["run_id"]]
+        key = target["target"]
+        if key in answers:
+            raise ValueError(f"Duplicate target {key} in {target['run_id']}")
+        answers[key] = scores
+    for row in rows:
+        answers = by_run[row["run_id"]]
+        if set(answers) != {"benzamide_pyrazole", "lactam_dipeptide", "pyrimidine_piperazine"}:
+            raise ValueError(f"Incomplete target set in {row['run_id']}")
+        for key, aggregate in (("f1", "macro_f1"), ("precision", "macro_precision"),
+                               ("recall", "macro_recall"), ("exact_match", "exact_match_accuracy")):
+            row[aggregate] = statistics.mean(scores[key] for scores in answers.values())
+
+
 def aggregate_rows(rows: list[dict[str, Any]]) -> list[dict[str, Any]]:
     aggregates = []
     for model_label in MODEL_LABELS.values():
@@ -223,7 +248,6 @@ def main() -> int:
         raise ValueError(f"Missing dashboard study: {PROSPECTIVE_CAMPAIGN}")
 
     rows = build_rows(campaigns[PROSPECTIVE_CAMPAIGN])
-    aggregates = aggregate_rows(rows)
     target_payload = json.loads(args.target_score_pack.read_text(encoding="utf-8"))
     target_rows = target_payload.get("rows") or []
     if len(target_rows) != 90:
@@ -236,6 +260,8 @@ def main() -> int:
     if {row["run_id"] for row in target_rows} != expected_run_ids:
         raise ValueError("Task-16 target score pack run IDs do not match the frozen study")
     args.output_dir.mkdir(parents=True, exist_ok=True)
+    rescore_targets(rows, target_rows)
+    aggregates = aggregate_rows(rows)
     records_path = args.output_dir / "records.csv"
     aggregates_path = args.output_dir / "aggregates.csv"
     targets_path = args.output_dir / "target_records.csv"
@@ -248,7 +274,7 @@ def main() -> int:
     for path in sorted(args.cache_dir.glob("*.json")):
         payload = json.loads(path.read_text(encoding="utf-8"))
         if payload.get("source", {}).get("id") in source_ids:
-            snapshot_files[str(path)] = sha256_file(path)
+            snapshot_files[path.name] = sha256_file(path)
     manifest = {
         "generated_at": datetime.now(UTC).isoformat(),
         "git_commit": subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
@@ -264,6 +290,7 @@ def main() -> int:
             "sha256": sha256_file(args.target_score_pack),
         },
         "snapshot_files": snapshot_files,
+        "metric_definition": "Full distinct parsed tuples against the recorded reference set.",
     }
     (args.output_dir / "source_manifest.json").write_text(
         json.dumps(manifest, indent=2, sort_keys=True) + "\n", encoding="utf-8"

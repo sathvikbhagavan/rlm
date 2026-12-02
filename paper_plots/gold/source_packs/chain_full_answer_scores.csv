@@ -1,0 +1,431 @@
+run_id,task,historical_f1,lower_f1,upper_f1,evidence
+full-claude-haiku-4.5-tier4-task13-codeact-x100-r01,tier4/task13,0.5,0.3055555555555556,0.3055555555555556,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-codeact-x100-r02,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-codeact-x100-r03,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-codeact-x100-r04,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-codeact-x100-r05,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-codeact-x500-r01,tier4/task13,0.0,0.0,0.0,zero historical true positives
+full-claude-haiku-4.5-tier4-task13-codeact-x500-r02,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-codeact-x500-r03,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-codeact-x500-r04,tier4/task13,0.5,0.5,0.5,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-codeact-x500-r05,tier4/task13,0.5,0.5,0.5,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-llm-x100-r01,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-llm-x100-r02,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-llm-x100-r03,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-llm-x100-r04,tier4/task13,0.25,0.16666666666666666,0.16666666666666666,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-llm-x100-r05,tier4/task13,0.25,0.16666666666666666,0.16666666666666666,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-llm-x500-r01,tier4/task13,0.0,0.0,0.0,zero historical true positives
+full-claude-haiku-4.5-tier4-task13-llm-x500-r02,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-llm-x500-r03,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-llm-x500-r04,tier4/task13,0.0,0.0,0.0,zero historical true positives
+full-claude-haiku-4.5-tier4-task13-llm-x500-r05,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-rlm-x100-r01,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-rlm-x100-r02,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-rlm-x100-r03,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-rlm-x100-r04,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-rlm-x100-r05,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-rlm-x500-r01,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-rlm-x500-r02,tier4/task13,0.5,0.5,0.5,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-rlm-x500-r03,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-rlm-x500-r04,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-rlm-x500-r05,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-rlm-xfull-r01,tier4/task13,0.08521870286576168,0.022545889864325618,0.022545889864325618,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-rlm-xfull-r02,tier4/task13,0.5886965867639395,0.15520669004387433,0.15520669004387433,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-rlm-xfull-r03,tier4/task13,0.0801526717557252,0.03230769230769231,0.03230769230769231,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-rlm-xfull-r04,tier4/task13,0.1899845121321631,0.07673060884070058,0.07673060884070058,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-rlm-xfull-r05,tier4/task13,0.26930639971397924,0.05367287123727196,0.05367287123727196,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task16-codeact-x100-r01,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task16-codeact-x100-r02,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task16-codeact-x100-r03,tier4/task16,0.4111111111111111,0.4111111111111111,0.4111111111111111,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task16-codeact-x100-r04,tier4/task16,0.16666666666666666,0.16666666666666666,0.16666666666666666,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task16-codeact-x100-r05,tier4/task16,0.1,0.1,0.1,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task16-codeact-x500-r01,tier4/task16,0.32857142857142857,0.30857142857142855,0.30857142857142855,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task16-codeact-x500-r02,tier4/task16,0.425,0.275,0.275,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task16-codeact-x500-r03,tier4/task16,0.06857142857142857,0.06857142857142857,0.06857142857142857,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task16-codeact-x500-r04,tier4/task16,0.2,0.18,0.18,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task16-codeact-x500-r05,tier4/task16,0.4,0.3,0.3,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task16-llm-x100-r01,tier4/task16,0.06666666666666667,0.02857142857142857,0.02857142857142857,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task16-llm-x100-r02,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task16-llm-x100-r03,tier4/task16,0.06666666666666667,0.01818181818181818,0.01818181818181818,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task16-llm-x100-r04,tier4/task16,0.06666666666666667,0.02,0.02,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task16-llm-x100-r05,tier4/task16,0.06666666666666667,0.02,0.02,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task16-llm-x500-r01,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task16-llm-x500-r02,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task16-llm-x500-r03,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task16-llm-x500-r04,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task16-llm-x500-r05,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task16-rlm-x100-r01,tier4/task16,0.14444444444444443,0.14444444444444443,0.14444444444444443,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task16-rlm-x100-r02,tier4/task16,0.5063492063492063,0.5063492063492063,0.5063492063492063,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task16-rlm-x100-r03,tier4/task16,0.5,0.5,0.5,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task16-rlm-x100-r04,tier4/task16,0.5685714285714285,0.5619047619047619,0.5619047619047619,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task16-rlm-x100-r05,tier4/task16,0.4,0.38,0.38,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task16-rlm-x500-r01,tier4/task16,0.5,0.38,0.38,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task16-rlm-x500-r02,tier4/task16,0.24,0.15818181818181817,0.15818181818181817,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task16-rlm-x500-r03,tier4/task16,0.26857142857142857,0.2619047619047619,0.2619047619047619,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task16-rlm-x500-r04,tier4/task16,0.3619047619047619,0.2300865800865801,0.2300865800865801,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task16-rlm-x500-r05,tier4/task16,0.5844444444444445,0.46444444444444444,0.46444444444444444,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task16-rlm-xfull-r01,tier4/task16,0.1,3.1670625494853524e-05,3.1670625494853524e-05,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task16-rlm-xfull-r02,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task16-rlm-xfull-r03,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task16-rlm-xfull-r04,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task16-rlm-xfull-r05,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task13-codeact-x100-r01,tier4/task13,0.75,0.6666666666666666,0.6666666666666666,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task13-codeact-x100-r02,tier4/task13,1.0,0.6055555555555555,0.6055555555555555,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task13-codeact-x100-r03,tier4/task13,,0.0,0.0,terminal failure
+full-deepseek-v4-flash-tier4-task13-codeact-x100-r04,tier4/task13,0.75,0.3958333333333333,0.3958333333333333,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task13-codeact-x100-r05,tier4/task13,1.0,0.7291666666666666,0.7291666666666666,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task13-codeact-x500-r01,tier4/task13,1.0,0.7222222222222222,0.7222222222222222,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task13-codeact-x500-r02,tier4/task13,0.25,0.16666666666666666,0.16666666666666666,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task13-codeact-x500-r03,tier4/task13,1.0,0.7833333333333333,0.7833333333333333,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task13-codeact-x500-r04,tier4/task13,1.0,0.41805555555555557,0.41805555555555557,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task13-codeact-x500-r05,tier4/task13,1.0,0.7051282051282051,0.7051282051282051,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task13-llm-x100-r01,tier4/task13,0.5,0.05714285714285714,0.05714285714285714,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task13-llm-x100-r02,tier4/task13,0.25,0.02631578947368421,0.02631578947368421,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task13-llm-x100-r03,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task13-llm-x100-r04,tier4/task13,0.25,0.027777777777777776,0.027777777777777776,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task13-llm-x100-r05,tier4/task13,0.25,0.038461538461538464,0.038461538461538464,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task13-llm-x500-r01,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task13-llm-x500-r02,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task13-llm-x500-r03,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task13-llm-x500-r04,tier4/task13,0.25,0.012195121951219513,0.012195121951219513,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task13-llm-x500-r05,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task13-rlm-x100-r01,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task13-rlm-x100-r02,tier4/task13,0.5,0.5,0.5,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task13-rlm-x100-r03,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task13-rlm-x100-r04,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task13-rlm-x100-r05,tier4/task13,0.5,0.5,0.5,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task13-rlm-x500-r01,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task13-rlm-x500-r02,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task13-rlm-x500-r03,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task13-rlm-x500-r04,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task13-rlm-x500-r05,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task13-rlm-xfull-r01,tier4/task13,0.3337022132796781,0.24863511799595753,0.24863511799595753,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task13-rlm-xfull-r02,tier4/task13,0.5036101083032491,0.27782432489251874,0.27782432489251874,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task13-rlm-xfull-r03,tier4/task13,0.0,0.0,0.0,zero historical true positives
+full-deepseek-v4-flash-tier4-task13-rlm-xfull-r04,tier4/task13,0.39425722145804676,0.26189504013285797,0.26189504013285797,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task13-rlm-xfull-r05,tier4/task13,0.7020449308755761,0.08095686019669926,0.08095686019669926,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task16-codeact-x100-r01,tier4/task16,,0.0,0.0,terminal failure
+full-deepseek-v4-flash-tier4-task16-codeact-x100-r02,tier4/task16,,0.0,0.0,terminal failure
+full-deepseek-v4-flash-tier4-task16-codeact-x100-r03,tier4/task16,,0.0,0.0,terminal failure
+full-deepseek-v4-flash-tier4-task16-codeact-x100-r04,tier4/task16,,0.0,0.0,terminal failure
+full-deepseek-v4-flash-tier4-task16-codeact-x100-r05,tier4/task16,,0.0,0.0,terminal failure
+full-deepseek-v4-flash-tier4-task16-codeact-x500-r01,tier4/task16,,0.0,0.0,terminal failure
+full-deepseek-v4-flash-tier4-task16-codeact-x500-r02,tier4/task16,,0.0,0.0,terminal failure
+full-deepseek-v4-flash-tier4-task16-codeact-x500-r03,tier4/task16,,0.0,0.0,terminal failure
+full-deepseek-v4-flash-tier4-task16-codeact-x500-r04,tier4/task16,,0.0,0.0,terminal failure
+full-deepseek-v4-flash-tier4-task16-codeact-x500-r05,tier4/task16,,0.0,0.0,terminal failure
+full-deepseek-v4-flash-tier4-task16-llm-x100-r01,tier4/task16,0.2333333333333333,0.0481283422459893,0.0481283422459893,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task16-llm-x100-r02,tier4/task16,0.05,0.008333333333333333,0.008333333333333333,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task16-llm-x100-r03,tier4/task16,0.15,0.03355263157894737,0.03355263157894737,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task16-llm-x100-r04,tier4/task16,0.13333333333333333,0.04722222222222222,0.04722222222222222,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task16-llm-x100-r05,tier4/task16,0.13333333333333333,0.041025641025641026,0.041025641025641026,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task16-llm-x500-r01,tier4/task16,0.13333333333333333,0.08095238095238094,0.08095238095238094,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task16-llm-x500-r02,tier4/task16,0.05,0.010526315789473684,0.010526315789473684,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task16-llm-x500-r03,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task16-llm-x500-r04,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task16-llm-x500-r05,tier4/task16,0.06666666666666667,0.01818181818181818,0.01818181818181818,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task16-rlm-x100-r01,tier4/task16,0.5583333333333333,0.361,0.361,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task16-rlm-x100-r02,tier4/task16,0.4916666666666666,0.3625152625152625,0.3625152625152625,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task16-rlm-x100-r03,tier4/task16,0.26666666666666666,0.26666666666666666,0.26666666666666666,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task16-rlm-x100-r04,tier4/task16,0.4916666666666666,0.32,0.32,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task16-rlm-x100-r05,tier4/task16,0.425,0.405,0.405,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task16-rlm-x500-r01,tier4/task16,0.325,0.2869047619047619,0.2869047619047619,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task16-rlm-x500-r02,tier4/task16,0.2694444444444445,0.2583333333333333,0.2583333333333333,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task16-rlm-x500-r03,tier4/task16,0.36666666666666664,0.2771929824561403,0.2771929824561403,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task16-rlm-x500-r04,tier4/task16,0.325,0.27166666666666667,0.27166666666666667,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task16-rlm-x500-r05,tier4/task16,0.325,0.2226190476190476,0.2226190476190476,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task16-rlm-xfull-r01,tier4/task16,0.08809523809523809,0.04866359447004608,0.04866359447004608,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task16-rlm-xfull-r02,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task16-rlm-xfull-r03,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task16-rlm-xfull-r04,tier4/task16,0.05,0.04,0.04,archived answer or sample counts
+full-deepseek-v4-flash-tier4-task16-rlm-xfull-r05,tier4/task16,0.06666666666666667,0.03529411764705882,0.03529411764705882,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-codeact-x100-r01,tier4/task13,1.0,0.8125,0.8125,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-codeact-x100-r02,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-codeact-x100-r03,tier4/task13,0.75,0.6666666666666666,0.6666666666666666,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-codeact-x100-r04,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-codeact-x100-r05,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-codeact-x500-r01,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-codeact-x500-r02,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-codeact-x500-r03,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-codeact-x500-r04,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-codeact-x500-r05,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-llm-x100-r01,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-llm-x100-r02,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-llm-x100-r03,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-llm-x100-r04,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-llm-x100-r05,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-llm-x500-r01,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-llm-x500-r02,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-llm-x500-r03,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-llm-x500-r04,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-llm-x500-r05,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-rlm-x100-r01,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-rlm-x100-r02,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-rlm-x100-r03,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-rlm-x100-r04,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-rlm-x100-r05,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-rlm-x500-r01,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-rlm-x500-r02,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-rlm-x500-r03,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-rlm-x500-r04,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-rlm-x500-r05,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-rlm-xfull-r01,tier4/task13,0.9520449308755761,0.3221215188312374,0.3221215188312374,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-rlm-xfull-r02,tier4/task13,0.8845814199929354,0.3177754641742797,0.3177754641742797,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-rlm-xfull-r03,tier4/task13,0.8768544604438431,0.30805703872752543,0.30805703872752543,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-rlm-xfull-r04,tier4/task13,0.8115721700177052,0.307838019917076,0.307838019917076,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-rlm-xfull-r05,tier4/task13,0.9520449308755761,0.3221215188312374,0.3221215188312374,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-codeact-x100-r01,tier4/task16,0.4833333333333333,0.48333333333333334,0.48333333333333334,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-codeact-x100-r02,tier4/task16,0.4583333333333333,0.4583333333333333,0.4583333333333333,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-codeact-x100-r03,tier4/task16,0.5083333333333333,0.5083333333333333,0.5083333333333333,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-codeact-x100-r04,tier4/task16,0.2583333333333333,0.2583333333333333,0.2583333333333333,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-codeact-x100-r05,tier4/task16,0.3583333333333333,0.35833333333333334,0.35833333333333334,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-codeact-x500-r01,tier4/task16,0.4333333333333333,0.43333333333333335,0.43333333333333335,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-codeact-x500-r02,tier4/task16,0.5583333333333333,0.5583333333333333,0.5583333333333333,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-codeact-x500-r03,tier4/task16,0.425,0.405,0.405,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-codeact-x500-r04,tier4/task16,0.4583333333333333,0.4583333333333333,0.4583333333333333,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-codeact-x500-r05,tier4/task16,0.5583333333333333,0.525,0.525,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-llm-x100-r01,tier4/task16,0.5583333333333333,0.5583333333333333,0.5583333333333333,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-llm-x100-r02,tier4/task16,0.5583333333333333,0.5583333333333333,0.5583333333333333,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-llm-x100-r03,tier4/task16,0.5916666666666666,0.5916666666666667,0.5916666666666667,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-llm-x100-r04,tier4/task16,0.5583333333333333,0.5583333333333333,0.5583333333333333,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-llm-x100-r05,tier4/task16,0.5583333333333333,0.5583333333333333,0.5583333333333333,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-llm-x500-r01,tier4/task16,0.5583333333333333,0.5583333333333333,0.5583333333333333,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-llm-x500-r02,tier4/task16,0.5583333333333333,0.5583333333333333,0.5583333333333333,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-llm-x500-r03,tier4/task16,0.5583333333333333,0.5583333333333333,0.5583333333333333,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-llm-x500-r04,tier4/task16,0.5583333333333333,0.5583333333333333,0.5583333333333333,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-llm-x500-r05,tier4/task16,0.5583333333333333,0.5583333333333333,0.5583333333333333,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-rlm-x100-r01,tier4/task16,0.4583333333333333,0.4583333333333333,0.4583333333333333,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-rlm-x100-r02,tier4/task16,0.625,0.625,0.625,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-rlm-x100-r03,tier4/task16,0.615,0.6083333333333333,0.6083333333333333,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-rlm-x100-r04,tier4/task16,0.5583333333333333,0.5583333333333333,0.5583333333333333,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-rlm-x100-r05,tier4/task16,0.4583333333333333,0.4583333333333333,0.4583333333333333,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-rlm-x500-r01,tier4/task16,0.4583333333333333,0.4583333333333333,0.4583333333333333,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-rlm-x500-r02,tier4/task16,0.6583333333333333,0.6083333333333333,0.6083333333333333,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-rlm-x500-r03,tier4/task16,0.625,0.625,0.625,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-rlm-x500-r04,tier4/task16,0.5583333333333333,0.5583333333333333,0.5583333333333333,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-rlm-x500-r05,tier4/task16,0.525,0.505,0.505,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-rlm-xfull-r01,tier4/task16,0.06666666666666667,0.06666666666666667,0.06666666666666667,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-rlm-xfull-r02,tier4/task16,,0.0,0.0,terminal failure
+full-gemini-3.7-flash-tier4-task16-rlm-xfull-r03,tier4/task16,,0.0,0.0,terminal failure
+full-gemini-3.7-flash-tier4-task16-rlm-xfull-r04,tier4/task16,,0.0,0.0,terminal failure
+full-gemini-3.7-flash-tier4-task16-rlm-xfull-r05,tier4/task16,0.09733333333333333,0.09733333333333333,0.09733333333333333,archived answer or sample counts
+full-gpt-5-mini-tier4-task13-codeact-x100-r01,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+full-gpt-5-mini-tier4-task13-codeact-x100-r02,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+full-gpt-5-mini-tier4-task13-codeact-x100-r03,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+full-gpt-5-mini-tier4-task13-codeact-x100-r04,tier4/task13,0.5,0.5,0.5,archived answer or sample counts
+full-gpt-5-mini-tier4-task13-codeact-x100-r05,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+full-gpt-5-mini-tier4-task13-codeact-x500-r01,tier4/task13,0.0,0.0,0.0,zero historical true positives
+full-gpt-5-mini-tier4-task13-codeact-x500-r02,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+full-gpt-5-mini-tier4-task13-codeact-x500-r03,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+full-gpt-5-mini-tier4-task13-codeact-x500-r04,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+full-gpt-5-mini-tier4-task13-codeact-x500-r05,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+full-gpt-5-mini-tier4-task13-llm-x100-r01,tier4/task13,0.0,0.0,0.0,zero historical true positives
+full-gpt-5-mini-tier4-task13-llm-x100-r02,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
+full-gpt-5-mini-tier4-task13-llm-x100-r03,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
+full-gpt-5-mini-tier4-task13-llm-x100-r04,tier4/task13,0.0,0.0,0.0,zero historical true positives
+full-gpt-5-mini-tier4-task13-llm-x100-r05,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
+full-gpt-5-mini-tier4-task13-llm-x500-r01,tier4/task13,0.0,0.0,0.0,zero historical true positives
+full-gpt-5-mini-tier4-task13-llm-x500-r02,tier4/task13,0.0,0.0,0.0,zero historical true positives
+full-gpt-5-mini-tier4-task13-llm-x500-r03,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
+full-gpt-5-mini-tier4-task13-llm-x500-r04,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
+full-gpt-5-mini-tier4-task13-llm-x500-r05,tier4/task13,0.0,0.0,0.0,zero historical true positives
+full-gpt-5-mini-tier4-task13-rlm-x100-r01,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+full-gpt-5-mini-tier4-task13-rlm-x100-r02,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+full-gpt-5-mini-tier4-task13-rlm-x100-r03,tier4/task13,0.5,0.5,0.5,archived answer or sample counts
+full-gpt-5-mini-tier4-task13-rlm-x100-r04,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+full-gpt-5-mini-tier4-task13-rlm-x100-r05,tier4/task13,0.5,0.5,0.5,archived answer or sample counts
+full-gpt-5-mini-tier4-task13-rlm-x500-r01,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+full-gpt-5-mini-tier4-task13-rlm-x500-r02,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+full-gpt-5-mini-tier4-task13-rlm-x500-r03,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
+full-gpt-5-mini-tier4-task13-rlm-x500-r04,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+full-gpt-5-mini-tier4-task13-rlm-x500-r05,tier4/task13,0.5,0.5,0.5,archived answer or sample counts
+full-gpt-5-mini-tier4-task13-rlm-xfull-r01,tier4/task13,0.6232643234704417,0.07738685116814285,0.07738685116814285,archived answer or sample counts
+full-gpt-5-mini-tier4-task13-rlm-xfull-r02,tier4/task13,0.6613048498296946,0.15717889189869486,0.15717889189869486,archived answer or sample counts
+full-gpt-5-mini-tier4-task13-rlm-xfull-r03,tier4/task13,0.25,0.24116465863453815,0.24116465863453815,archived answer or sample counts
+full-gpt-5-mini-tier4-task13-rlm-xfull-r04,tier4/task13,0.5641818506847076,0.07570798628693536,0.07570798628693536,archived answer or sample counts
+full-gpt-5-mini-tier4-task13-rlm-xfull-r05,tier4/task13,0.20982696830952471,0.009604264479602304,0.009604264479602304,archived answer or sample counts
+full-gpt-5-mini-tier4-task16-codeact-x100-r01,tier4/task16,0.2019047619047619,0.2019047619047619,0.2019047619047619,archived answer or sample counts
+full-gpt-5-mini-tier4-task16-codeact-x100-r02,tier4/task16,0.17777777777777776,0.17777777777777776,0.17777777777777776,archived answer or sample counts
+full-gpt-5-mini-tier4-task16-codeact-x100-r03,tier4/task16,0.044444444444444446,0.04444444444444444,0.04444444444444444,archived answer or sample counts
+full-gpt-5-mini-tier4-task16-codeact-x100-r04,tier4/task16,0.13999999999999999,0.14,0.14,archived answer or sample counts
+full-gpt-5-mini-tier4-task16-codeact-x100-r05,tier4/task16,0.19166666666666665,0.19166666666666665,0.19166666666666665,archived answer or sample counts
+full-gpt-5-mini-tier4-task16-codeact-x500-r01,tier4/task16,0.11111111111111112,0.1111111111111111,0.1111111111111111,archived answer or sample counts
+full-gpt-5-mini-tier4-task16-codeact-x500-r02,tier4/task16,0.23968253968253966,0.23968253968253966,0.23968253968253966,archived answer or sample counts
+full-gpt-5-mini-tier4-task16-codeact-x500-r03,tier4/task16,0.26666666666666666,0.24666666666666667,0.24666666666666667,archived answer or sample counts
+full-gpt-5-mini-tier4-task16-codeact-x500-r04,tier4/task16,0.225,0.1869047619047619,0.1869047619047619,archived answer or sample counts
+full-gpt-5-mini-tier4-task16-codeact-x500-r05,tier4/task16,0.26666666666666666,0.22857142857142856,0.22857142857142856,archived answer or sample counts
+full-gpt-5-mini-tier4-task16-llm-x100-r01,tier4/task16,0.06666666666666667,0.06666666666666667,0.06666666666666667,archived answer or sample counts
+full-gpt-5-mini-tier4-task16-llm-x100-r02,tier4/task16,0.06666666666666667,0.06666666666666667,0.06666666666666667,archived answer or sample counts
+full-gpt-5-mini-tier4-task16-llm-x100-r03,tier4/task16,0.11666666666666665,0.11666666666666667,0.11666666666666667,archived answer or sample counts
+full-gpt-5-mini-tier4-task16-llm-x100-r04,tier4/task16,0.06666666666666667,0.06666666666666667,0.06666666666666667,archived answer or sample counts
+full-gpt-5-mini-tier4-task16-llm-x100-r05,tier4/task16,0.06666666666666667,0.06666666666666667,0.06666666666666667,archived answer or sample counts
+full-gpt-5-mini-tier4-task16-llm-x500-r01,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-gpt-5-mini-tier4-task16-llm-x500-r02,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-gpt-5-mini-tier4-task16-llm-x500-r03,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-gpt-5-mini-tier4-task16-llm-x500-r04,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-gpt-5-mini-tier4-task16-llm-x500-r05,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-gpt-5-mini-tier4-task16-rlm-x100-r01,tier4/task16,0.22857142857142856,0.22857142857142856,0.22857142857142856,archived answer or sample counts
+full-gpt-5-mini-tier4-task16-rlm-x100-r02,tier4/task16,0.3111111111111111,0.3111111111111111,0.3111111111111111,archived answer or sample counts
+full-gpt-5-mini-tier4-task16-rlm-x100-r03,tier4/task16,0.4111111111111111,0.4111111111111111,0.4111111111111111,archived answer or sample counts
+full-gpt-5-mini-tier4-task16-rlm-x100-r04,tier4/task16,0.22857142857142856,0.22857142857142856,0.22857142857142856,archived answer or sample counts
+full-gpt-5-mini-tier4-task16-rlm-x100-r05,tier4/task16,0.2619047619047619,0.2419047619047619,0.2419047619047619,archived answer or sample counts
+full-gpt-5-mini-tier4-task16-rlm-x500-r01,tier4/task16,0.2333333333333333,0.19523809523809524,0.19523809523809524,archived answer or sample counts
+full-gpt-5-mini-tier4-task16-rlm-x500-r02,tier4/task16,0.26666666666666666,0.26666666666666666,0.26666666666666666,archived answer or sample counts
+full-gpt-5-mini-tier4-task16-rlm-x500-r03,tier4/task16,0.16666666666666666,0.16666666666666666,0.16666666666666666,archived answer or sample counts
+full-gpt-5-mini-tier4-task16-rlm-x500-r04,tier4/task16,0.2333333333333333,0.21666666666666667,0.21666666666666667,archived answer or sample counts
+full-gpt-5-mini-tier4-task16-rlm-x500-r05,tier4/task16,0.27301587301587305,0.223015873015873,0.223015873015873,archived answer or sample counts
+full-gpt-5-mini-tier4-task16-rlm-xfull-r01,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-gpt-5-mini-tier4-task16-rlm-xfull-r02,tier4/task16,0.0590909090909091,1.359256800204934e-05,1.359256800204934e-05,archived answer or sample counts
+full-gpt-5-mini-tier4-task16-rlm-xfull-r03,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-gpt-5-mini-tier4-task16-rlm-xfull-r04,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-gpt-5-mini-tier4-task16-rlm-xfull-r05,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-codeact-x100-r01,tier4/task13,0.75,0.6666666666666666,0.6666666666666666,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-codeact-x100-r02,tier4/task13,0.5,0.5,0.5,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-codeact-x100-r03,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-codeact-x100-r04,tier4/task13,0.75,0.6666666666666666,0.6666666666666666,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-codeact-x100-r05,tier4/task13,1.0,0.8333333333333333,0.8333333333333333,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-codeact-x500-r01,tier4/task13,1.0,0.9166666666666666,0.9166666666666666,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-codeact-x500-r02,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-codeact-x500-r03,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-codeact-x500-r04,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-codeact-x500-r05,tier4/task13,1.0,0.875,0.875,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-llm-x100-r01,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-llm-x100-r02,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-llm-x100-r03,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-llm-x100-r04,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-llm-x100-r05,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-llm-x500-r01,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-llm-x500-r02,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-llm-x500-r03,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-llm-x500-r04,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-llm-x500-r05,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-rlm-x100-r01,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-rlm-x100-r02,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-rlm-x100-r03,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-rlm-x100-r04,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-rlm-x100-r05,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-rlm-x500-r01,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-rlm-x500-r02,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-rlm-x500-r03,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-rlm-x500-r04,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-rlm-x500-r05,tier4/task13,0.5,0.5,0.5,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-rlm-xfull-r01,tier4/task13,0.8791045038909313,0.33041280555696495,0.33041280555696495,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-rlm-xfull-r02,tier4/task13,0.5110764009915625,0.1652111170672028,0.1652111170672028,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-rlm-xfull-r03,tier4/task13,0.6983965014577259,0.07902991615765736,0.07902991615765736,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-rlm-xfull-r04,tier4/task13,0.4536970676800338,0.2761039706867424,0.2761039706867424,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-rlm-xfull-r05,tier4/task13,0.9155082801252435,0.3134948270195861,0.3134948270195861,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-codeact-x100-r01,tier4/task16,0.7694444444444445,0.6957287157287158,0.6957287157287158,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-codeact-x100-r02,tier4/task16,0.725,0.675,0.675,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-codeact-x100-r03,tier4/task16,0.7694444444444445,0.7021428571428572,0.7021428571428572,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-codeact-x100-r04,tier4/task16,0.7316666666666667,0.6621428571428571,0.6621428571428571,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-codeact-x100-r05,tier4/task16,0.7694444444444445,0.6993650793650794,0.6993650793650794,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-codeact-x500-r01,tier4/task16,0.7583333333333334,0.6531818181818182,0.6531818181818182,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-codeact-x500-r02,tier4/task16,0.8027777777777778,0.6246969696969698,0.6246969696969698,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-codeact-x500-r03,tier4/task16,0.6694444444444445,0.5021428571428571,0.5021428571428571,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-codeact-x500-r04,tier4/task16,0.5361111111111111,0.42660818713450294,0.42660818713450294,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-codeact-x500-r05,tier4/task16,0.8027777777777778,0.5443650793650794,0.5443650793650794,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-llm-x100-r01,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-llm-x100-r02,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-llm-x100-r03,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-llm-x100-r04,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-llm-x100-r05,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-llm-x500-r01,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-llm-x500-r02,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-llm-x500-r03,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-llm-x500-r04,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-llm-x500-r05,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-rlm-x100-r01,tier4/task16,0.7027777777777777,0.7027777777777777,0.7027777777777777,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-rlm-x100-r02,tier4/task16,0.6583333333333334,0.625,0.625,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-rlm-x100-r03,tier4/task16,0.6361111111111111,0.625,0.625,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-rlm-x100-r04,tier4/task16,0.6694444444444445,0.6583333333333333,0.6583333333333333,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-rlm-x100-r05,tier4/task16,0.625,0.625,0.625,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-rlm-x500-r01,tier4/task16,0.725,0.6494444444444445,0.6494444444444445,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-rlm-x500-r02,tier4/task16,0.6361111111111111,0.6094444444444445,0.6094444444444445,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-rlm-x500-r03,tier4/task16,0.4333333333333333,0.43333333333333335,0.43333333333333335,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-rlm-x500-r04,tier4/task16,0.5916666666666666,0.555,0.555,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-rlm-x500-r05,tier4/task16,0.625,0.605,0.605,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-rlm-xfull-r01,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-rlm-xfull-r02,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-rlm-xfull-r03,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-rlm-xfull-r04,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-rlm-xfull-r05,tier4/task16,,0.0,0.0,terminal failure
+full-qwen3.5-397b-tier4-task13-codeact-x1000-r01,tier4/task13,0.75,0.6666666666666666,0.6666666666666666,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-codeact-x1000-r02,tier4/task13,0.5,0.5,0.5,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-codeact-x1000-r03,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-codeact-x1000-r04,tier4/task13,0.5,0.5,0.5,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-codeact-x1000-r05,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-codeact-x1000-r01,tier4/task16,0.6619047619047619,0.4184004884004884,0.4184004884004884,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-codeact-x1000-r02,tier4/task16,0.765,0.5957692307692308,0.5957692307692308,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-codeact-x1000-r03,tier4/task16,0.5666666666666667,0.53,0.53,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-codeact-x1000-r04,tier4/task16,0.6027777777777777,0.3469933362306244,0.3469933362306244,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-codeact-x1000-r05,tier4/task16,0.7694444444444445,0.5222222222222223,0.5222222222222223,archived answer or sample counts
+x1000-openrouter-full-deepseek-v4-flash-tier4-task13-codeact-x1000-r01,tier4/task13,0.5,0.5,0.5,archived answer or sample counts
+x1000-openrouter-full-deepseek-v4-flash-tier4-task13-codeact-x1000-r02,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+x1000-openrouter-full-deepseek-v4-flash-tier4-task13-codeact-x1000-r03,tier4/task13,0.5,0.5,0.5,archived answer or sample counts
+x1000-openrouter-full-deepseek-v4-flash-tier4-task13-codeact-x1000-r04,tier4/task13,,0.0,0.0,terminal failure
+x1000-openrouter-full-deepseek-v4-flash-tier4-task13-codeact-x1000-r05,tier4/task13,,0.0,0.0,terminal failure
+x1000-openrouter-full-deepseek-v4-flash-tier4-task16-codeact-x1000-r01,tier4/task16,,0.0,0.0,terminal failure
+x1000-openrouter-full-deepseek-v4-flash-tier4-task16-codeact-x1000-r02,tier4/task16,,0.0,0.0,terminal failure
+x1000-openrouter-full-deepseek-v4-flash-tier4-task16-codeact-x1000-r03,tier4/task16,,0.0,0.0,terminal failure
+x1000-openrouter-full-deepseek-v4-flash-tier4-task16-codeact-x1000-r04,tier4/task16,,0.0,0.0,terminal failure
+x1000-openrouter-full-deepseek-v4-flash-tier4-task16-codeact-x1000-r05,tier4/task16,,0.0,0.0,terminal failure
+full-gemini-3.7-flash-tier4-task13-codeact-x1000-r01,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-codeact-x1000-r02,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-codeact-x1000-r03,tier4/task13,1.0,0.9166666666666666,0.9166666666666666,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-codeact-x1000-r04,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task13-codeact-x1000-r05,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-codeact-x1000-r01,tier4/task16,0.4333333333333333,0.43333333333333335,0.43333333333333335,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-codeact-x1000-r02,tier4/task16,0.4,0.4,0.4,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-codeact-x1000-r03,tier4/task16,0.4333333333333333,0.43333333333333335,0.43333333333333335,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-codeact-x1000-r04,tier4/task16,0.4,0.4,0.4,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-codeact-x1000-r05,tier4/task16,0.325,0.27936507936507937,0.27936507936507937,archived answer or sample counts
+x1000-direct-openai-full-gpt-5-mini-tier4-task13-codeact-x1000-r01,tier4/task13,,0.0,0.0,terminal failure
+x1000-direct-openai-full-gpt-5-mini-tier4-task13-codeact-x1000-r02,tier4/task13,,0.0,0.0,terminal failure
+x1000-direct-openai-full-gpt-5-mini-tier4-task13-codeact-x1000-r03,tier4/task13,,0.0,0.0,terminal failure
+x1000-direct-openai-full-gpt-5-mini-tier4-task13-codeact-x1000-r04,tier4/task13,,0.0,0.0,terminal failure
+x1000-direct-openai-full-gpt-5-mini-tier4-task13-codeact-x1000-r05,tier4/task13,,0.0,0.0,terminal failure
+x1000-direct-openai-full-gpt-5-mini-tier4-task16-codeact-x1000-r01,tier4/task16,,0.0,0.0,terminal failure
+x1000-direct-openai-full-gpt-5-mini-tier4-task16-codeact-x1000-r02,tier4/task16,,0.0,0.0,terminal failure
+x1000-direct-openai-full-gpt-5-mini-tier4-task16-codeact-x1000-r03,tier4/task16,,0.0,0.0,terminal failure
+x1000-direct-openai-full-gpt-5-mini-tier4-task16-codeact-x1000-r04,tier4/task16,,0.0,0.0,terminal failure
+x1000-direct-openai-full-gpt-5-mini-tier4-task16-codeact-x1000-r05,tier4/task16,,0.0,0.0,terminal failure
+full-qwen3.5-397b-tier4-task13-rlm-x1000-r01,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-rlm-x1000-r02,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-rlm-x1000-r03,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-rlm-x1000-r04,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-rlm-x1000-r05,tier4/task13,0.5,0.5,0.5,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-rlm-x1000-r01,tier4/task16,0.43611111111111106,0.40888888888888886,0.40888888888888886,archived answer or sample counts
+full-qwen3.5-397b-tier4-task16-rlm-x1000-r02,tier4/task16,0.6361111111111111,0.0,0.6361111111111111,prediction counts unavailable
+full-qwen3.5-397b-tier4-task16-rlm-x1000-r03,tier4/task16,0.5916666666666666,0.0,0.5916666666666666,prediction counts unavailable
+full-qwen3.5-397b-tier4-task16-rlm-x1000-r04,tier4/task16,0.525,0.0,0.525,prediction counts unavailable
+full-qwen3.5-397b-tier4-task16-rlm-x1000-r05,tier4/task16,0.525,0.0,0.525,prediction counts unavailable
+x1000-openrouter-full-deepseek-v4-flash-tier4-task13-rlm-x1000-r01,tier4/task13,0.5,0.5,0.5,archived answer or sample counts
+x1000-openrouter-full-deepseek-v4-flash-tier4-task13-rlm-x1000-r02,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
+x1000-openrouter-full-deepseek-v4-flash-tier4-task13-rlm-x1000-r03,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+x1000-openrouter-full-deepseek-v4-flash-tier4-task13-rlm-x1000-r04,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+x1000-openrouter-full-deepseek-v4-flash-tier4-task13-rlm-x1000-r05,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+x1000-openrouter-full-deepseek-v4-flash-tier4-task16-rlm-x1000-r01,tier4/task16,0.36666666666666664,0.0,0.36666666666666664,prediction counts unavailable
+x1000-openrouter-full-deepseek-v4-flash-tier4-task16-rlm-x1000-r02,tier4/task16,0.32499999999999996,0.0,0.32499999999999996,prediction counts unavailable
+x1000-openrouter-full-deepseek-v4-flash-tier4-task16-rlm-x1000-r03,tier4/task16,0.26666666666666666,0.0,0.26666666666666666,prediction counts unavailable
+x1000-openrouter-full-deepseek-v4-flash-tier4-task16-rlm-x1000-r04,tier4/task16,0.3333333333333333,0.0,0.3333333333333333,prediction counts unavailable
+x1000-openrouter-full-deepseek-v4-flash-tier4-task16-rlm-x1000-r05,tier4/task16,0.19166666666666665,0.0,0.19166666666666665,prediction counts unavailable
+full-gemini-3.7-flash-tier4-task16-rlm-x1000-r01,tier4/task16,0.425,0.425,0.425,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-rlm-x1000-r02,tier4/task16,0.5916666666666667,0.5716666666666667,0.5716666666666667,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-rlm-x1000-r03,tier4/task16,0.525,0.525,0.525,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-rlm-x1000-r04,tier4/task16,0.525,0.525,0.525,archived answer or sample counts
+full-gemini-3.7-flash-tier4-task16-rlm-x1000-r05,tier4/task16,0.5583333333333333,0.5583333333333333,0.5583333333333333,archived answer or sample counts
+x1000-openrouter-full-gemini-3.7-flash-tier4-task13-rlm-x1000-r01,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+x1000-openrouter-full-gemini-3.7-flash-tier4-task13-rlm-x1000-r02,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+x1000-openrouter-full-gemini-3.7-flash-tier4-task13-rlm-x1000-r03,tier4/task13,,0.0,0.0,terminal failure
+x1000-openrouter-full-gemini-3.7-flash-tier4-task13-rlm-x1000-r04,tier4/task13,,0.0,0.0,terminal failure
+x1000-openrouter-full-gemini-3.7-flash-tier4-task13-rlm-x1000-r05,tier4/task13,,0.0,0.0,terminal failure
+x1000-direct-openai-full-gpt-5-mini-tier4-task13-rlm-x1000-r01,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+x1000-direct-openai-full-gpt-5-mini-tier4-task13-rlm-x1000-r02,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+x1000-direct-openai-full-gpt-5-mini-tier4-task13-rlm-x1000-r03,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
+x1000-direct-openai-full-gpt-5-mini-tier4-task13-rlm-x1000-r04,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+x1000-direct-openai-full-gpt-5-mini-tier4-task13-rlm-x1000-r05,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+x1000-direct-openai-full-gpt-5-mini-tier4-task16-rlm-x1000-r01,tier4/task16,0.40634920634920635,0.27269841269841266,0.27269841269841266,archived answer or sample counts
+x1000-direct-openai-full-gpt-5-mini-tier4-task16-rlm-x1000-r02,tier4/task16,0.1619047619047619,0.14523809523809522,0.14523809523809522,archived answer or sample counts
+x1000-direct-openai-full-gpt-5-mini-tier4-task16-rlm-x1000-r03,tier4/task16,0.40634920634920635,0.3457142857142857,0.3457142857142857,archived answer or sample counts
+x1000-direct-openai-full-gpt-5-mini-tier4-task16-rlm-x1000-r04,tier4/task16,0.29523809523809524,0.24523809523809523,0.24523809523809523,archived answer or sample counts
+x1000-direct-openai-full-gpt-5-mini-tier4-task16-rlm-x1000-r05,tier4/task16,0.2,0.13076923076923078,0.13076923076923078,archived answer or sample counts
