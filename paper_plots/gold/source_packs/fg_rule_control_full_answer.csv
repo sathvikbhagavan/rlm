@@ -1,0 +1,64 @@
+run_id,arm,model,context,historical_f1,lower_f1,upper_f1,evidence
+oracle-executor-tier4-task13-x100,executor,Deterministic executor,100,1.0,1.0,1.0,direct executor compares complete predicted and expected sets
+oracle-executor-tier4-task13-x500,executor,Deterministic executor,500,1.0,1.0,1.0,direct executor compares complete predicted and expected sets
+oracle-executor-tier4-task13-xfull,executor,Deterministic executor,full,1.0,1.0,1.0,direct executor compares complete predicted and expected sets
+full-claude-haiku-4.5-tier4-task13-rlm-x100-r01,ordinary,Claude Haiku 4.5,100,0.25,0.25,0.25,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-rlm-x100-r02,ordinary,Claude Haiku 4.5,100,0.25,0.25,0.25,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-rlm-x100-r03,ordinary,Claude Haiku 4.5,100,0.25,0.25,0.25,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-rlm-x100-r04,ordinary,Claude Haiku 4.5,100,0.0,0.0,0.0,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-rlm-x100-r05,ordinary,Claude Haiku 4.5,100,0.25,0.25,0.25,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-rlm-x500-r01,ordinary,Claude Haiku 4.5,500,0.25,0.25,0.25,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-rlm-x500-r02,ordinary,Claude Haiku 4.5,500,0.5,0.5,0.5,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-rlm-x500-r03,ordinary,Claude Haiku 4.5,500,0.0,0.0,0.0,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-rlm-x500-r04,ordinary,Claude Haiku 4.5,500,0.25,0.25,0.25,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-rlm-x500-r05,ordinary,Claude Haiku 4.5,500,0.25,0.25,0.25,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-rlm-xfull-r01,ordinary,Claude Haiku 4.5,full,0.08521870286576168,0.022545889864325618,0.022545889864325618,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-rlm-xfull-r02,ordinary,Claude Haiku 4.5,full,0.5886965867639395,0.15520669004387433,0.15520669004387433,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-rlm-xfull-r03,ordinary,Claude Haiku 4.5,full,0.0801526717557252,0.03230769230769231,0.03230769230769231,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-rlm-xfull-r04,ordinary,Claude Haiku 4.5,full,0.1899845121321631,0.07673060884070058,0.07673060884070058,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-rlm-xfull-r05,ordinary,Claude Haiku 4.5,full,0.26930639971397924,0.05367287123727196,0.05367287123727196,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-rlm-x100-r01,ordinary,Qwen 3.5,100,1.0,1.0,1.0,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-rlm-x100-r02,ordinary,Qwen 3.5,100,0.75,0.75,0.75,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-rlm-x100-r03,ordinary,Qwen 3.5,100,0.75,0.75,0.75,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-rlm-x100-r04,ordinary,Qwen 3.5,100,0.75,0.75,0.75,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-rlm-x100-r05,ordinary,Qwen 3.5,100,0.75,0.75,0.75,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-rlm-x500-r01,ordinary,Qwen 3.5,500,1.0,1.0,1.0,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-rlm-x500-r02,ordinary,Qwen 3.5,500,0.75,0.75,0.75,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-rlm-x500-r03,ordinary,Qwen 3.5,500,1.0,1.0,1.0,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-rlm-x500-r04,ordinary,Qwen 3.5,500,0.75,0.75,0.75,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-rlm-x500-r05,ordinary,Qwen 3.5,500,0.5,0.5,0.5,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-rlm-xfull-r01,ordinary,Qwen 3.5,full,0.8791045038909313,0.33041280555696495,0.33041280555696495,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-rlm-xfull-r02,ordinary,Qwen 3.5,full,0.5110764009915625,0.1652111170672028,0.1652111170672028,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-rlm-xfull-r03,ordinary,Qwen 3.5,full,0.6983965014577259,0.07902991615765736,0.07902991615765736,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-rlm-xfull-r04,ordinary,Qwen 3.5,full,0.4536970676800338,0.2761039706867424,0.2761039706867424,archived answer or sample counts
+full-qwen3.5-397b-tier4-task13-rlm-xfull-r05,ordinary,Qwen 3.5,full,0.9155082801252435,0.3134948270195861,0.3134948270195861,archived answer or sample counts
+oracle-claude-haiku-4.5-tier4-task13-x100-r01,predicate,Claude Haiku 4.5,100,0.5,0.5,0.5,archived sample counts
+oracle-claude-haiku-4.5-tier4-task13-x100-r02,predicate,Claude Haiku 4.5,100,0.0,0.0,0.0,archived sample counts
+oracle-claude-haiku-4.5-tier4-task13-x100-r03,predicate,Claude Haiku 4.5,100,0.5,0.5,0.5,archived sample counts
+oracle-claude-haiku-4.5-tier4-task13-x100-r04,predicate,Claude Haiku 4.5,100,0.25,0.25,0.25,archived sample counts
+oracle-claude-haiku-4.5-tier4-task13-x100-r05,predicate,Claude Haiku 4.5,100,0.25,0.25,0.25,archived sample counts
+oracle-claude-haiku-4.5-tier4-task13-x500-r01,predicate,Claude Haiku 4.5,500,0.5,0.5,0.5,archived sample counts
+oracle-claude-haiku-4.5-tier4-task13-x500-r02,predicate,Claude Haiku 4.5,500,0.0,0.0,0.0,archived sample counts
+oracle-claude-haiku-4.5-tier4-task13-x500-r03,predicate,Claude Haiku 4.5,500,0.5,0.5,0.5,archived sample counts
+oracle-claude-haiku-4.5-tier4-task13-x500-r04,predicate,Claude Haiku 4.5,500,0.75,0.75,0.75,archived sample counts
+oracle-claude-haiku-4.5-tier4-task13-x500-r05,predicate,Claude Haiku 4.5,500,0.5,0.5,0.5,archived sample counts
+oracle-claude-haiku-4.5-tier4-task13-xfull-r01,predicate,Claude Haiku 4.5,full,0.0,0.0,0.0,archived sample counts
+oracle-claude-haiku-4.5-tier4-task13-xfull-r02,predicate,Claude Haiku 4.5,full,0.19024305955535076,0.01840747221881653,0.01840747221881653,archived sample counts
+oracle-claude-haiku-4.5-tier4-task13-xfull-r03,predicate,Claude Haiku 4.5,full,0.5,0.25972937042837924,0.25972937042837924,archived sample counts
+oracle-claude-haiku-4.5-tier4-task13-xfull-r04,predicate,Claude Haiku 4.5,full,0.0,0.0,0.0,archived sample counts
+oracle-claude-haiku-4.5-tier4-task13-xfull-r05,predicate,Claude Haiku 4.5,full,0.3301526717557252,0.06626099861980009,0.06626099861980009,archived sample counts
+oracle-qwen3.5-397b-tier4-task13-x100-r01,predicate,Qwen 3.5,100,1.0,1.0,1.0,archived sample counts
+oracle-qwen3.5-397b-tier4-task13-x100-r02,predicate,Qwen 3.5,100,0.5,0.5,0.5,archived sample counts
+oracle-qwen3.5-397b-tier4-task13-x100-r03,predicate,Qwen 3.5,100,0.75,0.75,0.75,archived sample counts
+oracle-qwen3.5-397b-tier4-task13-x100-r04,predicate,Qwen 3.5,100,1.0,1.0,1.0,archived sample counts
+oracle-qwen3.5-397b-tier4-task13-x100-r05,predicate,Qwen 3.5,100,0.75,0.75,0.75,archived sample counts
+oracle-qwen3.5-397b-tier4-task13-x500-r01,predicate,Qwen 3.5,500,1.0,1.0,1.0,archived sample counts
+oracle-qwen3.5-397b-tier4-task13-x500-r02,predicate,Qwen 3.5,500,1.0,1.0,1.0,archived sample counts
+oracle-qwen3.5-397b-tier4-task13-x500-r03,predicate,Qwen 3.5,500,1.0,1.0,1.0,archived sample counts
+oracle-qwen3.5-397b-tier4-task13-x500-r04,predicate,Qwen 3.5,500,0.75,0.6666666666666666,0.6666666666666666,archived sample counts
+oracle-qwen3.5-397b-tier4-task13-x500-r05,predicate,Qwen 3.5,500,1.0,1.0,1.0,archived sample counts
+oracle-qwen3.5-397b-tier4-task13-xfull-r01,predicate,Qwen 3.5,full,0.09632705230260534,0.09584114841716951,0.09584114841716951,archived sample counts
+oracle-qwen3.5-397b-tier4-task13-xfull-r02,predicate,Qwen 3.5,full,0.31133768352365415,0.2553490557976587,0.2553490557976587,archived sample counts
+oracle-qwen3.5-397b-tier4-task13-xfull-r03,predicate,Qwen 3.5,full,0.750831255195345,0.09118636741246608,0.09118636741246608,archived sample counts
+oracle-qwen3.5-397b-tier4-task13-xfull-r04,predicate,Qwen 3.5,full,0.75,0.293682676740487,0.293682676740487,archived sample counts
+oracle-qwen3.5-397b-tier4-task13-xfull-r05,predicate,Qwen 3.5,full,0.8737698505685028,0.32160610416265195,0.32160610416265195,archived sample counts

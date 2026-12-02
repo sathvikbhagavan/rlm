@@ -1,12 +1,12 @@
 run_id,task,historical_f1,lower_f1,upper_f1,evidence
 full-claude-haiku-4.5-tier4-task13-codeact-x100-r01,tier4/task13,0.5,0.3055555555555556,0.3055555555555556,archived answer or sample counts
 full-claude-haiku-4.5-tier4-task13-codeact-x100-r02,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
-full-claude-haiku-4.5-tier4-task13-codeact-x100-r03,tier4/task13,0.25,0.0,0.25,prediction counts unavailable
-full-claude-haiku-4.5-tier4-task13-codeact-x100-r04,tier4/task13,0.25,0.0,0.25,prediction counts unavailable
+full-claude-haiku-4.5-tier4-task13-codeact-x100-r03,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-codeact-x100-r04,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
 full-claude-haiku-4.5-tier4-task13-codeact-x100-r05,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
 full-claude-haiku-4.5-tier4-task13-codeact-x500-r01,tier4/task13,0.0,0.0,0.0,zero historical true positives
 full-claude-haiku-4.5-tier4-task13-codeact-x500-r02,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
-full-claude-haiku-4.5-tier4-task13-codeact-x500-r03,tier4/task13,0.25,0.0,0.25,prediction counts unavailable
+full-claude-haiku-4.5-tier4-task13-codeact-x500-r03,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
 full-claude-haiku-4.5-tier4-task13-codeact-x500-r04,tier4/task13,0.5,0.5,0.5,archived answer or sample counts
 full-claude-haiku-4.5-tier4-task13-codeact-x500-r05,tier4/task13,0.5,0.5,0.5,archived answer or sample counts
 full-claude-haiku-4.5-tier4-task13-llm-x100-r01,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
@@ -19,20 +19,20 @@ full-claude-haiku-4.5-tier4-task13-llm-x500-r02,tier4/task13,0.0,0.0,0.0,archive
 full-claude-haiku-4.5-tier4-task13-llm-x500-r03,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
 full-claude-haiku-4.5-tier4-task13-llm-x500-r04,tier4/task13,0.0,0.0,0.0,zero historical true positives
 full-claude-haiku-4.5-tier4-task13-llm-x500-r05,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
-full-claude-haiku-4.5-tier4-task13-rlm-x100-r01,tier4/task13,0.25,0.0,0.25,prediction counts unavailable
-full-claude-haiku-4.5-tier4-task13-rlm-x100-r02,tier4/task13,0.25,0.0,0.25,prediction counts unavailable
+full-claude-haiku-4.5-tier4-task13-rlm-x100-r01,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
+full-claude-haiku-4.5-tier4-task13-rlm-x100-r02,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
 full-claude-haiku-4.5-tier4-task13-rlm-x100-r03,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
 full-claude-haiku-4.5-tier4-task13-rlm-x100-r04,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
-full-claude-haiku-4.5-tier4-task13-rlm-x100-r05,tier4/task13,0.25,0.0,0.25,prediction counts unavailable
+full-claude-haiku-4.5-tier4-task13-rlm-x100-r05,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
 full-claude-haiku-4.5-tier4-task13-rlm-x500-r01,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
 full-claude-haiku-4.5-tier4-task13-rlm-x500-r02,tier4/task13,0.5,0.5,0.5,archived answer or sample counts
 full-claude-haiku-4.5-tier4-task13-rlm-x500-r03,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
 full-claude-haiku-4.5-tier4-task13-rlm-x500-r04,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
-full-claude-haiku-4.5-tier4-task13-rlm-x500-r05,tier4/task13,0.25,0.0,0.25,prediction counts unavailable
+full-claude-haiku-4.5-tier4-task13-rlm-x500-r05,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
 full-claude-haiku-4.5-tier4-task13-rlm-xfull-r01,tier4/task13,0.08521870286576168,0.022545889864325618,0.022545889864325618,archived answer or sample counts
-full-claude-haiku-4.5-tier4-task13-rlm-xfull-r02,tier4/task13,0.5886965867639395,0.0,0.5886965867639395,prediction counts unavailable
+full-claude-haiku-4.5-tier4-task13-rlm-xfull-r02,tier4/task13,0.5886965867639395,0.15520669004387433,0.15520669004387433,archived answer or sample counts
 full-claude-haiku-4.5-tier4-task13-rlm-xfull-r03,tier4/task13,0.0801526717557252,0.03230769230769231,0.03230769230769231,archived answer or sample counts
-full-claude-haiku-4.5-tier4-task13-rlm-xfull-r04,tier4/task13,0.1899845121321631,0.0,0.1899845121321631,prediction counts unavailable
+full-claude-haiku-4.5-tier4-task13-rlm-xfull-r04,tier4/task13,0.1899845121321631,0.07673060884070058,0.07673060884070058,archived answer or sample counts
 full-claude-haiku-4.5-tier4-task13-rlm-xfull-r05,tier4/task13,0.26930639971397924,0.05367287123727196,0.05367287123727196,archived answer or sample counts
 full-claude-haiku-4.5-tier4-task16-codeact-x100-r01,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
 full-claude-haiku-4.5-tier4-task16-codeact-x100-r02,tier4/task16,0.0,0.0,0.0,archived answer or sample counts
@@ -93,16 +93,16 @@ full-deepseek-v4-flash-tier4-task13-rlm-x100-r01,tier4/task13,0.75,0.75,0.75,arc
 full-deepseek-v4-flash-tier4-task13-rlm-x100-r02,tier4/task13,0.5,0.5,0.5,archived answer or sample counts
 full-deepseek-v4-flash-tier4-task13-rlm-x100-r03,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
 full-deepseek-v4-flash-tier4-task13-rlm-x100-r04,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
-full-deepseek-v4-flash-tier4-task13-rlm-x100-r05,tier4/task13,0.5,0.0,0.5,prediction counts unavailable
+full-deepseek-v4-flash-tier4-task13-rlm-x100-r05,tier4/task13,0.5,0.5,0.5,archived answer or sample counts
 full-deepseek-v4-flash-tier4-task13-rlm-x500-r01,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
-full-deepseek-v4-flash-tier4-task13-rlm-x500-r02,tier4/task13,0.75,0.0,0.75,prediction counts unavailable
+full-deepseek-v4-flash-tier4-task13-rlm-x500-r02,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
 full-deepseek-v4-flash-tier4-task13-rlm-x500-r03,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
 full-deepseek-v4-flash-tier4-task13-rlm-x500-r04,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
 full-deepseek-v4-flash-tier4-task13-rlm-x500-r05,tier4/task13,0.0,0.0,0.0,archived answer or sample counts
 full-deepseek-v4-flash-tier4-task13-rlm-xfull-r01,tier4/task13,0.3337022132796781,0.24863511799595753,0.24863511799595753,archived answer or sample counts
-full-deepseek-v4-flash-tier4-task13-rlm-xfull-r02,tier4/task13,0.5036101083032491,0.0,0.5036101083032491,prediction counts unavailable
+full-deepseek-v4-flash-tier4-task13-rlm-xfull-r02,tier4/task13,0.5036101083032491,0.27782432489251874,0.27782432489251874,archived answer or sample counts
 full-deepseek-v4-flash-tier4-task13-rlm-xfull-r03,tier4/task13,0.0,0.0,0.0,zero historical true positives
-full-deepseek-v4-flash-tier4-task13-rlm-xfull-r04,tier4/task13,0.39425722145804676,0.0,0.39425722145804676,prediction counts unavailable
+full-deepseek-v4-flash-tier4-task13-rlm-xfull-r04,tier4/task13,0.39425722145804676,0.26189504013285797,0.26189504013285797,archived answer or sample counts
 full-deepseek-v4-flash-tier4-task13-rlm-xfull-r05,tier4/task13,0.7020449308755761,0.08095686019669926,0.08095686019669926,archived answer or sample counts
 full-deepseek-v4-flash-tier4-task16-codeact-x100-r01,tier4/task16,,0.0,0.0,terminal failure
 full-deepseek-v4-flash-tier4-task16-codeact-x100-r02,tier4/task16,,0.0,0.0,terminal failure
@@ -215,8 +215,8 @@ full-gpt-5-mini-tier4-task13-codeact-x100-r03,tier4/task13,0.75,0.75,0.75,archiv
 full-gpt-5-mini-tier4-task13-codeact-x100-r04,tier4/task13,0.5,0.5,0.5,archived answer or sample counts
 full-gpt-5-mini-tier4-task13-codeact-x100-r05,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
 full-gpt-5-mini-tier4-task13-codeact-x500-r01,tier4/task13,0.0,0.0,0.0,zero historical true positives
-full-gpt-5-mini-tier4-task13-codeact-x500-r02,tier4/task13,0.75,0.0,0.75,prediction counts unavailable
-full-gpt-5-mini-tier4-task13-codeact-x500-r03,tier4/task13,0.75,0.0,0.75,prediction counts unavailable
+full-gpt-5-mini-tier4-task13-codeact-x500-r02,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+full-gpt-5-mini-tier4-task13-codeact-x500-r03,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
 full-gpt-5-mini-tier4-task13-codeact-x500-r04,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
 full-gpt-5-mini-tier4-task13-codeact-x500-r05,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
 full-gpt-5-mini-tier4-task13-llm-x100-r01,tier4/task13,0.0,0.0,0.0,zero historical true positives
@@ -234,14 +234,14 @@ full-gpt-5-mini-tier4-task13-rlm-x100-r02,tier4/task13,1.0,1.0,1.0,archived answ
 full-gpt-5-mini-tier4-task13-rlm-x100-r03,tier4/task13,0.5,0.5,0.5,archived answer or sample counts
 full-gpt-5-mini-tier4-task13-rlm-x100-r04,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
 full-gpt-5-mini-tier4-task13-rlm-x100-r05,tier4/task13,0.5,0.5,0.5,archived answer or sample counts
-full-gpt-5-mini-tier4-task13-rlm-x500-r01,tier4/task13,0.75,0.0,0.75,prediction counts unavailable
+full-gpt-5-mini-tier4-task13-rlm-x500-r01,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
 full-gpt-5-mini-tier4-task13-rlm-x500-r02,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
-full-gpt-5-mini-tier4-task13-rlm-x500-r03,tier4/task13,0.25,0.0,0.25,prediction counts unavailable
-full-gpt-5-mini-tier4-task13-rlm-x500-r04,tier4/task13,0.75,0.0,0.75,prediction counts unavailable
+full-gpt-5-mini-tier4-task13-rlm-x500-r03,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
+full-gpt-5-mini-tier4-task13-rlm-x500-r04,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
 full-gpt-5-mini-tier4-task13-rlm-x500-r05,tier4/task13,0.5,0.5,0.5,archived answer or sample counts
 full-gpt-5-mini-tier4-task13-rlm-xfull-r01,tier4/task13,0.6232643234704417,0.07738685116814285,0.07738685116814285,archived answer or sample counts
 full-gpt-5-mini-tier4-task13-rlm-xfull-r02,tier4/task13,0.6613048498296946,0.15717889189869486,0.15717889189869486,archived answer or sample counts
-full-gpt-5-mini-tier4-task13-rlm-xfull-r03,tier4/task13,0.25,0.0,0.25,prediction counts unavailable
+full-gpt-5-mini-tier4-task13-rlm-xfull-r03,tier4/task13,0.25,0.24116465863453815,0.24116465863453815,archived answer or sample counts
 full-gpt-5-mini-tier4-task13-rlm-xfull-r04,tier4/task13,0.5641818506847076,0.07570798628693536,0.07570798628693536,archived answer or sample counts
 full-gpt-5-mini-tier4-task13-rlm-xfull-r05,tier4/task13,0.20982696830952471,0.009604264479602304,0.009604264479602304,archived answer or sample counts
 full-gpt-5-mini-tier4-task16-codeact-x100-r01,tier4/task16,0.2019047619047619,0.2019047619047619,0.2019047619047619,archived answer or sample counts
@@ -359,9 +359,9 @@ full-qwen3.5-397b-tier4-task16-codeact-x1000-r02,tier4/task16,0.765,0.5957692307
 full-qwen3.5-397b-tier4-task16-codeact-x1000-r03,tier4/task16,0.5666666666666667,0.53,0.53,archived answer or sample counts
 full-qwen3.5-397b-tier4-task16-codeact-x1000-r04,tier4/task16,0.6027777777777777,0.3469933362306244,0.3469933362306244,archived answer or sample counts
 full-qwen3.5-397b-tier4-task16-codeact-x1000-r05,tier4/task16,0.7694444444444445,0.5222222222222223,0.5222222222222223,archived answer or sample counts
-x1000-openrouter-full-deepseek-v4-flash-tier4-task13-codeact-x1000-r01,tier4/task13,0.5,0.0,0.5,prediction counts unavailable
-x1000-openrouter-full-deepseek-v4-flash-tier4-task13-codeact-x1000-r02,tier4/task13,0.75,0.0,0.75,prediction counts unavailable
-x1000-openrouter-full-deepseek-v4-flash-tier4-task13-codeact-x1000-r03,tier4/task13,0.5,0.0,0.5,prediction counts unavailable
+x1000-openrouter-full-deepseek-v4-flash-tier4-task13-codeact-x1000-r01,tier4/task13,0.5,0.5,0.5,archived answer or sample counts
+x1000-openrouter-full-deepseek-v4-flash-tier4-task13-codeact-x1000-r02,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+x1000-openrouter-full-deepseek-v4-flash-tier4-task13-codeact-x1000-r03,tier4/task13,0.5,0.5,0.5,archived answer or sample counts
 x1000-openrouter-full-deepseek-v4-flash-tier4-task13-codeact-x1000-r04,tier4/task13,,0.0,0.0,terminal failure
 x1000-openrouter-full-deepseek-v4-flash-tier4-task13-codeact-x1000-r05,tier4/task13,,0.0,0.0,terminal failure
 x1000-openrouter-full-deepseek-v4-flash-tier4-task16-codeact-x1000-r01,tier4/task16,,0.0,0.0,terminal failure
@@ -399,11 +399,11 @@ full-qwen3.5-397b-tier4-task16-rlm-x1000-r02,tier4/task16,0.6361111111111111,0.0
 full-qwen3.5-397b-tier4-task16-rlm-x1000-r03,tier4/task16,0.5916666666666666,0.0,0.5916666666666666,prediction counts unavailable
 full-qwen3.5-397b-tier4-task16-rlm-x1000-r04,tier4/task16,0.525,0.0,0.525,prediction counts unavailable
 full-qwen3.5-397b-tier4-task16-rlm-x1000-r05,tier4/task16,0.525,0.0,0.525,prediction counts unavailable
-x1000-openrouter-full-deepseek-v4-flash-tier4-task13-rlm-x1000-r01,tier4/task13,0.5,0.0,0.5,prediction counts unavailable
-x1000-openrouter-full-deepseek-v4-flash-tier4-task13-rlm-x1000-r02,tier4/task13,0.25,0.0,0.25,prediction counts unavailable
-x1000-openrouter-full-deepseek-v4-flash-tier4-task13-rlm-x1000-r03,tier4/task13,0.75,0.0,0.75,prediction counts unavailable
-x1000-openrouter-full-deepseek-v4-flash-tier4-task13-rlm-x1000-r04,tier4/task13,0.75,0.0,0.75,prediction counts unavailable
-x1000-openrouter-full-deepseek-v4-flash-tier4-task13-rlm-x1000-r05,tier4/task13,0.75,0.0,0.75,prediction counts unavailable
+x1000-openrouter-full-deepseek-v4-flash-tier4-task13-rlm-x1000-r01,tier4/task13,0.5,0.5,0.5,archived answer or sample counts
+x1000-openrouter-full-deepseek-v4-flash-tier4-task13-rlm-x1000-r02,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
+x1000-openrouter-full-deepseek-v4-flash-tier4-task13-rlm-x1000-r03,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+x1000-openrouter-full-deepseek-v4-flash-tier4-task13-rlm-x1000-r04,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+x1000-openrouter-full-deepseek-v4-flash-tier4-task13-rlm-x1000-r05,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
 x1000-openrouter-full-deepseek-v4-flash-tier4-task16-rlm-x1000-r01,tier4/task16,0.36666666666666664,0.0,0.36666666666666664,prediction counts unavailable
 x1000-openrouter-full-deepseek-v4-flash-tier4-task16-rlm-x1000-r02,tier4/task16,0.32499999999999996,0.0,0.32499999999999996,prediction counts unavailable
 x1000-openrouter-full-deepseek-v4-flash-tier4-task16-rlm-x1000-r03,tier4/task16,0.26666666666666666,0.0,0.26666666666666666,prediction counts unavailable
@@ -414,16 +414,16 @@ full-gemini-3.7-flash-tier4-task16-rlm-x1000-r02,tier4/task16,0.5916666666666667
 full-gemini-3.7-flash-tier4-task16-rlm-x1000-r03,tier4/task16,0.525,0.525,0.525,archived answer or sample counts
 full-gemini-3.7-flash-tier4-task16-rlm-x1000-r04,tier4/task16,0.525,0.525,0.525,archived answer or sample counts
 full-gemini-3.7-flash-tier4-task16-rlm-x1000-r05,tier4/task16,0.5583333333333333,0.5583333333333333,0.5583333333333333,archived answer or sample counts
-x1000-openrouter-full-gemini-3.7-flash-tier4-task13-rlm-x1000-r01,tier4/task13,1.0,0.0,1.0,prediction counts unavailable
-x1000-openrouter-full-gemini-3.7-flash-tier4-task13-rlm-x1000-r02,tier4/task13,1.0,0.0,1.0,prediction counts unavailable
+x1000-openrouter-full-gemini-3.7-flash-tier4-task13-rlm-x1000-r01,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
+x1000-openrouter-full-gemini-3.7-flash-tier4-task13-rlm-x1000-r02,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
 x1000-openrouter-full-gemini-3.7-flash-tier4-task13-rlm-x1000-r03,tier4/task13,,0.0,0.0,terminal failure
 x1000-openrouter-full-gemini-3.7-flash-tier4-task13-rlm-x1000-r04,tier4/task13,,0.0,0.0,terminal failure
 x1000-openrouter-full-gemini-3.7-flash-tier4-task13-rlm-x1000-r05,tier4/task13,,0.0,0.0,terminal failure
-x1000-direct-openai-full-gpt-5-mini-tier4-task13-rlm-x1000-r01,tier4/task13,0.75,0.0,0.75,prediction counts unavailable
-x1000-direct-openai-full-gpt-5-mini-tier4-task13-rlm-x1000-r02,tier4/task13,0.75,0.0,0.75,prediction counts unavailable
-x1000-direct-openai-full-gpt-5-mini-tier4-task13-rlm-x1000-r03,tier4/task13,0.25,0.0,0.25,prediction counts unavailable
-x1000-direct-openai-full-gpt-5-mini-tier4-task13-rlm-x1000-r04,tier4/task13,0.75,0.0,0.75,prediction counts unavailable
-x1000-direct-openai-full-gpt-5-mini-tier4-task13-rlm-x1000-r05,tier4/task13,1.0,0.0,1.0,prediction counts unavailable
+x1000-direct-openai-full-gpt-5-mini-tier4-task13-rlm-x1000-r01,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+x1000-direct-openai-full-gpt-5-mini-tier4-task13-rlm-x1000-r02,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+x1000-direct-openai-full-gpt-5-mini-tier4-task13-rlm-x1000-r03,tier4/task13,0.25,0.25,0.25,archived answer or sample counts
+x1000-direct-openai-full-gpt-5-mini-tier4-task13-rlm-x1000-r04,tier4/task13,0.75,0.75,0.75,archived answer or sample counts
+x1000-direct-openai-full-gpt-5-mini-tier4-task13-rlm-x1000-r05,tier4/task13,1.0,1.0,1.0,archived answer or sample counts
 x1000-direct-openai-full-gpt-5-mini-tier4-task16-rlm-x1000-r01,tier4/task16,0.40634920634920635,0.27269841269841266,0.27269841269841266,archived answer or sample counts
 x1000-direct-openai-full-gpt-5-mini-tier4-task16-rlm-x1000-r02,tier4/task16,0.1619047619047619,0.14523809523809522,0.14523809523809522,archived answer or sample counts
 x1000-direct-openai-full-gpt-5-mini-tier4-task16-rlm-x1000-r03,tier4/task16,0.40634920634920635,0.3457142857142857,0.3457142857142857,archived answer or sample counts
